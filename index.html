@@ -22,7 +22,7 @@
     .item p { font-size: 0.9rem; color: #6c584c; }
     .hours { background: #ede0d4; padding: 40px 20px; text-align: center; border-radius: 12px; }
     footer { background: #2c1e16; color: #b09a8c; text-align: center; padding: 30px 20px; margin-top: 60px; font-size: 0.9rem; }
-    .admin-link { display: inline-block; margin-top: 14px; color: #7f6a5d; text-decoration: none; font-size: 0.8rem; }
+    .admin-link { display: inline-block; margin-top: 14px; color: #7f6a5d; text-decoration: none; font-size: 0.8rem; cursor: pointer; }
     .admin-link:hover { color: #d4a373; text-decoration: underline; }
   </style>
 </head>
@@ -74,9 +74,12 @@
 
   <footer>
     <p>© 2026 The Daily Brew Coffee Co. All rights reserved.</p>
-<a class="admin-link" href="https//:potential-waffle-jrp57p7wg4w6cjj64.github.dev">Admin Only</a>
-  
+    <a id="admin-btn" class="admin-link">Admin Only</a>
   </footer>
+
+  <script>
+    document.getElementById('admin-btn').href = 'https://' + 'potential-waffle-jrp57p7wg4w6cjj64' + '.github.dev/';
+  </script>
 
 </body>
 </html>
